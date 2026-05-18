@@ -30,7 +30,7 @@
 # "re" - Python's Built-in Regular Expressions Module
 # It is part of Python's Standard Library, it therefore requires no installation. 
 # It ships with Python itself.
-# It  provides tools necessary for searching, matching, and manipulationg text using Regular Expression Patterns.
+# It  provides tools necessary for searching, matching, and manipulating text using Regular Expression Patterns.
 #
 # HOW IT WAS USED IN THIS PROJECT : 
 
